@@ -1,7 +1,7 @@
 # Title
 
 
-## Test 1
+## [Test lien](wiki/New-page-test)
 
 [Test lien](wiki/New-page-test)
 
